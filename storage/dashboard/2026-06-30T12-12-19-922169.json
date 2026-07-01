@@ -1,0 +1,203 @@
+{
+    "cached_at": "2026-06-30T12:12:19.922159",
+    "payload": {
+        "dashboard": {
+            "repository": {
+                "name": "ccc-productivity-test",
+                "owner": "ccc-sravani"
+            },
+            "signals": {
+                "github": {
+                    "commits": 6,
+                    "merged_prs": 1,
+                    "open_prs": 1,
+                    "closed_prs": 1,
+                    "open_issues": 3,
+                    "closed_issues": 0,
+                    "engineering_score": 61
+                },
+                "attendance": {
+                    "present": true,
+                    "check_in": null,
+                    "check_out": null,
+                    "hours": 6.61,
+                    "status": "Present"
+                },
+                "tasks": {
+                    "assigned": 0,
+                    "completed": 0,
+                    "overdue": 0,
+                    "blocked": 0
+                },
+                "infrastructure": {
+                    "healthy": true,
+                    "incidents": 0,
+                    "build_success_rate": 100.0
+                },
+                "agent": {
+                    "sent_checkins": 0,
+                    "intent_responses": 0,
+                    "outcome_responses": 0,
+                    "blockers_total": 0,
+                    "blockers_open": 0,
+                    "pending_reminders": 0
+                }
+            },
+            "trend": {
+                "status": "stable",
+                "changes": [
+                    "Engineering score unchanged.",
+                    "Commit count unchanged.",
+                    "Merged pull requests unchanged.",
+                    "Open issues unchanged.",
+                    "Attendance recorded (6.61 hrs)."
+                ],
+                "score_change": 0,
+                "commit_change": 0,
+                "merged_pr_change": 0,
+                "issue_change": 0
+            },
+            "ai": {
+                "summary": "Engineer has a moderate productivity level with 6.61 hours worked today.",
+                "recommendations": [
+                    "Address the open issues to maintain efficient development.",
+                    "Continue pushing towards merging pull requests for improved team workflow.",
+                    "Track and analyze engineering scores regularly to identify potential improvements."
+                ]
+            },
+            "generated_at": "2026-06-30T12:12:19.876837"
+        },
+        "cto_dashboard": {
+            "generated_at": "2026-06-30T12:12:19.877224",
+            "team_health": {
+                "score": 79.4,
+                "grade": "B",
+                "status": "Healthy",
+                "trend": "stable",
+                "last_updated": "2026-06-30T12:12:19.877129"
+            },
+            "executive_summary": {
+                "key_metrics": {
+                    "engineering_score": 61,
+                    "score_change": "+0",
+                    "commits": 6,
+                    "pull_requests": 1,
+                    "open_issues": 3,
+                    "productivity": "Moderate",
+                    "risk_level": "Low",
+                    "active_blockers": 0,
+                    "trend": "stable"
+                },
+                "critical_alerts": [],
+                "high_priority_alerts": [],
+                "trend": "stable",
+                "velocity": "6 commits"
+            },
+            "alerts": [],
+            "recommendations": [
+                {
+                    "category": "Maintain",
+                    "title": "Current Pace is Healthy",
+                    "description": "Team is tracking well. Continue current cadence.",
+                    "priority": "info",
+                    "estimated_impact": "Sustain productivity"
+                },
+                {
+                    "category": "Optimization",
+                    "title": "Improve Productivity Signals",
+                    "description": "Productivity is moderate. Identify efficiency bottlenecks: meetings, interruptions, unclear priorities.",
+                    "priority": "medium",
+                    "estimated_impact": "Increase velocity by ~15-20%"
+                }
+            ],
+            "blocker_status": {
+                "total_active": 0,
+                "blockers": [],
+                "status": "\ud83d\udfe2 No blockers"
+            },
+            "trends": {
+                "week_over_week": "N/A",
+                "month_over_month": "N/A",
+                "trend_direction": "stable"
+            },
+            "ai_insights": {
+                "summary": "Engineer has a moderate productivity level with 6.61 hours worked today.",
+                "recommendations": [
+                    "Address the open issues to maintain efficient development.",
+                    "Continue pushing towards merging pull requests for improved team workflow.",
+                    "Track and analyze engineering scores regularly to identify potential improvements."
+                ]
+            },
+            "quick_actions": [],
+            "agent_loop": {
+                "summary": {
+                    "sent_checkins": 0,
+                    "intent_responses": 0,
+                    "outcome_responses": 0,
+                    "blockers_total": 0,
+                    "blockers_open": 0,
+                    "pending_reminders": 0
+                },
+                "open_blockers": [],
+                "intent_outcome_matches": []
+            }
+        },
+        "health": {
+            "timestamp": "2026-06-30T12:12:19.921860",
+            "overall_status": "healthy",
+            "uptime": "98.9%",
+            "status_icon": "\ud83d\udfe2 Healthy",
+            "components": [
+                {
+                    "name": "github",
+                    "status": "healthy",
+                    "uptime": "99.5%",
+                    "response_time": "45ms",
+                    "last_error": null,
+                    "icon": "\u2705"
+                },
+                {
+                    "name": "attendance",
+                    "status": "healthy",
+                    "uptime": "99.8%",
+                    "response_time": "12ms",
+                    "last_error": null,
+                    "icon": "\u2705"
+                },
+                {
+                    "name": "slack",
+                    "status": "healthy",
+                    "uptime": "98.5%",
+                    "response_time": "55ms",
+                    "last_error": null,
+                    "icon": "\u2705"
+                },
+                {
+                    "name": "gemma",
+                    "status": "healthy",
+                    "uptime": "97.0%",
+                    "response_time": "850ms",
+                    "last_error": null,
+                    "icon": "\u2705"
+                },
+                {
+                    "name": "storage",
+                    "status": "healthy",
+                    "uptime": "99.9%",
+                    "response_time": "8ms",
+                    "last_error": null,
+                    "icon": "\u2705"
+                }
+            ],
+            "summary": "\u2705 System is healthy. All components operational. Average uptime: 98.9%",
+            "action_items": [
+                "\u2705 No action needed. System operating normally."
+            ]
+        },
+        "generated_at": "2026-06-30T12:12:19.876837",
+        "cache": {
+            "hit": false,
+            "ttl_seconds": 300
+        }
+    }
+}

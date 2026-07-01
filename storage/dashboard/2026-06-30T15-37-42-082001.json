@@ -1,0 +1,476 @@
+{
+    "cached_at": "2026-06-30T15:37:42.081984",
+    "payload": {
+        "dashboard": {
+            "repository": {
+                "name": "ccc-productivity-test",
+                "owner": "ccc-sravani"
+            },
+            "signals": {
+                "github": {
+                    "commits": 6,
+                    "merged_prs": 1,
+                    "open_prs": 1,
+                    "closed_prs": 1,
+                    "open_issues": 3,
+                    "closed_issues": 0,
+                    "engineering_score": 61,
+                    "average_pr_cycle_hours": 0.01,
+                    "average_review_turnaround_hours": null,
+                    "stale_open_prs": 1,
+                    "commit_cadence_by_day": {
+                        "2026-06-22": 6
+                    },
+                    "contributors": {
+                        "ccc-sravani": {
+                            "commits": 6,
+                            "prs_opened": 2,
+                            "prs_merged": 1,
+                            "issues_opened": 3
+                        }
+                    }
+                },
+                "attendance": {
+                    "present": true,
+                    "check_in": null,
+                    "check_out": null,
+                    "hours": 6.61,
+                    "status": "Present"
+                },
+                "tasks": {
+                    "assigned": 0,
+                    "completed": 0,
+                    "overdue": 0,
+                    "blocked": 0
+                },
+                "infrastructure": {
+                    "healthy": true,
+                    "incidents": 0,
+                    "build_success_rate": 100.0
+                },
+                "agent": {
+                    "sent_checkins": 0,
+                    "intent_responses": 0,
+                    "outcome_responses": 0,
+                    "blockers_total": 0,
+                    "blockers_open": 0,
+                    "pending_reminders": 0,
+                    "closed_no_response": 0,
+                    "opted_in_engineers": 1
+                },
+                "disengagement": {
+                    "mode": "supportive_detection_no_auto_escalation",
+                    "signals": [
+                        {
+                            "engineer": "Chakravarthula Mounikha Naarayen",
+                            "engagement": {
+                                "engineer": "Chakravarthula Mounikha Naarayen",
+                                "date": "2026-06-30",
+                                "late_arrivals_7d": 1,
+                                "commit_trend_7d": 0.0,
+                                "response_rate_7d": 0.0,
+                                "sentiment_trend": "neutral",
+                                "disengagement_risk": "low"
+                            },
+                            "supportive_checkin_recommended": false,
+                            "reason": ""
+                        },
+                        {
+                            "engineer": "Gnyana Teja Samudrala",
+                            "engagement": {
+                                "engineer": "Gnyana Teja Samudrala",
+                                "date": "2026-06-30",
+                                "late_arrivals_7d": 1,
+                                "commit_trend_7d": 0.0,
+                                "response_rate_7d": 0.0,
+                                "sentiment_trend": "neutral",
+                                "disengagement_risk": "low"
+                            },
+                            "supportive_checkin_recommended": false,
+                            "reason": ""
+                        },
+                        {
+                            "engineer": "Harshitha Reddy Mandem",
+                            "engagement": {
+                                "engineer": "Harshitha Reddy Mandem",
+                                "date": "2026-06-30",
+                                "late_arrivals_7d": 1,
+                                "commit_trend_7d": 0.0,
+                                "response_rate_7d": 0.0,
+                                "sentiment_trend": "neutral",
+                                "disengagement_risk": "low"
+                            },
+                            "supportive_checkin_recommended": false,
+                            "reason": ""
+                        },
+                        {
+                            "engineer": "Shubham Prakash Chitte",
+                            "engagement": {
+                                "engineer": "Shubham Prakash Chitte",
+                                "date": "2026-06-30",
+                                "late_arrivals_7d": 1,
+                                "commit_trend_7d": 0.0,
+                                "response_rate_7d": 0.0,
+                                "sentiment_trend": "neutral",
+                                "disengagement_risk": "low"
+                            },
+                            "supportive_checkin_recommended": false,
+                            "reason": ""
+                        },
+                        {
+                            "engineer": "Sonali Thakur",
+                            "engagement": {
+                                "engineer": "Sonali Thakur",
+                                "date": "2026-06-30",
+                                "late_arrivals_7d": 0,
+                                "commit_trend_7d": 0.0,
+                                "response_rate_7d": 0.0,
+                                "sentiment_trend": "neutral",
+                                "disengagement_risk": "low"
+                            },
+                            "supportive_checkin_recommended": false,
+                            "reason": ""
+                        },
+                        {
+                            "engineer": "Srikar Chintalapally",
+                            "engagement": {
+                                "engineer": "Srikar Chintalapally",
+                                "date": "2026-06-30",
+                                "late_arrivals_7d": 1,
+                                "commit_trend_7d": 0.0,
+                                "response_rate_7d": 0.0,
+                                "sentiment_trend": "neutral",
+                                "disengagement_risk": "low"
+                            },
+                            "supportive_checkin_recommended": false,
+                            "reason": ""
+                        },
+                        {
+                            "engineer": "Vamshi Krishna Nallagutta",
+                            "engagement": {
+                                "engineer": "Vamshi Krishna Nallagutta",
+                                "date": "2026-06-30",
+                                "late_arrivals_7d": 1,
+                                "commit_trend_7d": 0.0,
+                                "response_rate_7d": 0.0,
+                                "sentiment_trend": "neutral",
+                                "disengagement_risk": "low"
+                            },
+                            "supportive_checkin_recommended": false,
+                            "reason": ""
+                        },
+                        {
+                            "engineer": "ccc-sravani",
+                            "engagement": {
+                                "engineer": "ccc-sravani",
+                                "date": "2026-06-30",
+                                "late_arrivals_7d": 0,
+                                "commit_trend_7d": 300.0,
+                                "response_rate_7d": 0.0,
+                                "sentiment_trend": "neutral",
+                                "disengagement_risk": "low"
+                            },
+                            "supportive_checkin_recommended": false,
+                            "reason": ""
+                        }
+                    ],
+                    "recommended_checkins": []
+                }
+            },
+            "trend": {
+                "status": "stable",
+                "changes": [
+                    "Engineering score unchanged.",
+                    "Commit count unchanged.",
+                    "Merged pull requests unchanged.",
+                    "Open issues unchanged.",
+                    "Attendance recorded (6.61 hrs)."
+                ],
+                "score_change": 0,
+                "commit_change": 0,
+                "merged_pr_change": 0,
+                "issue_change": 0
+            },
+            "ai": {
+                "summary": "The engineer has a moderate productivity level with limited progress on open issues.",
+                "recommendations": [
+                    "Prioritize addressing the 3 open issues to improve the engineering score and potentially reduce risk level.",
+                    "Consider streamlining or prioritizing tasks for improved workflow efficiency, aiming to increase the number of merged PRs.",
+                    "Monitor the open issues closely to identify potential blockers and proactively address them."
+                ]
+            },
+            "generated_at": "2026-06-30T15:37:41.949497",
+            "engineer_trends": {
+                "mode": "per_engineer_trends_no_ranking",
+                "engineers": {
+                    "ccc-sravani": {
+                        "commits_delta": 6,
+                        "prs_opened_delta": 2,
+                        "prs_merged_delta": 1,
+                        "issues_opened_delta": 3,
+                        "current": {
+                            "commits": 6,
+                            "prs_opened": 2,
+                            "prs_merged": 1,
+                            "issues_opened": 3
+                        },
+                        "previous": {},
+                        "interpretation": "New activity detected in current window."
+                    }
+                }
+            }
+        },
+        "cto_dashboard": {
+            "generated_at": "2026-06-30T15:37:41.950408",
+            "team_health": {
+                "score": 79.4,
+                "grade": "B",
+                "status": "Healthy",
+                "trend": "stable",
+                "last_updated": "2026-06-30T15:37:41.950285"
+            },
+            "executive_summary": {
+                "key_metrics": {
+                    "engineering_score": 61,
+                    "score_change": "+0",
+                    "commits": 6,
+                    "pull_requests": 1,
+                    "open_issues": 3,
+                    "productivity": "Moderate",
+                    "risk_level": "Low",
+                    "active_blockers": 0,
+                    "trend": "stable"
+                },
+                "critical_alerts": [],
+                "high_priority_alerts": [],
+                "trend": "stable",
+                "velocity": "6 commits"
+            },
+            "alerts": [],
+            "recommendations": [
+                {
+                    "category": "Maintain",
+                    "title": "Current Pace is Healthy",
+                    "description": "Team is tracking well. Continue current cadence.",
+                    "priority": "info",
+                    "estimated_impact": "Sustain productivity"
+                },
+                {
+                    "category": "Optimization",
+                    "title": "Improve Productivity Signals",
+                    "description": "Productivity is moderate. Identify efficiency bottlenecks: meetings, interruptions, unclear priorities.",
+                    "priority": "medium",
+                    "estimated_impact": "Increase velocity by ~15-20%"
+                }
+            ],
+            "blocker_status": {
+                "total_active": 0,
+                "blockers": [],
+                "status": "\ud83d\udfe2 No blockers"
+            },
+            "trends": {
+                "week_over_week": "N/A",
+                "month_over_month": "N/A",
+                "trend_direction": "stable"
+            },
+            "ai_insights": {
+                "summary": "The engineer has a moderate productivity level with limited progress on open issues.",
+                "recommendations": [
+                    "Prioritize addressing the 3 open issues to improve the engineering score and potentially reduce risk level.",
+                    "Consider streamlining or prioritizing tasks for improved workflow efficiency, aiming to increase the number of merged PRs.",
+                    "Monitor the open issues closely to identify potential blockers and proactively address them."
+                ]
+            },
+            "quick_actions": [],
+            "agent_loop": {
+                "summary": {
+                    "sent_checkins": 0,
+                    "intent_responses": 0,
+                    "outcome_responses": 0,
+                    "blockers_total": 0,
+                    "blockers_open": 0,
+                    "pending_reminders": 0,
+                    "closed_no_response": 0,
+                    "opted_in_engineers": 1
+                },
+                "open_blockers": [],
+                "intent_outcome_matches": [],
+                "disengagement": {
+                    "mode": "supportive_detection_no_auto_escalation",
+                    "signals": [
+                        {
+                            "engineer": "Chakravarthula Mounikha Naarayen",
+                            "engagement": {
+                                "engineer": "Chakravarthula Mounikha Naarayen",
+                                "date": "2026-06-30",
+                                "late_arrivals_7d": 1,
+                                "commit_trend_7d": 0.0,
+                                "response_rate_7d": 0.0,
+                                "sentiment_trend": "neutral",
+                                "disengagement_risk": "low"
+                            },
+                            "supportive_checkin_recommended": false,
+                            "reason": ""
+                        },
+                        {
+                            "engineer": "Gnyana Teja Samudrala",
+                            "engagement": {
+                                "engineer": "Gnyana Teja Samudrala",
+                                "date": "2026-06-30",
+                                "late_arrivals_7d": 1,
+                                "commit_trend_7d": 0.0,
+                                "response_rate_7d": 0.0,
+                                "sentiment_trend": "neutral",
+                                "disengagement_risk": "low"
+                            },
+                            "supportive_checkin_recommended": false,
+                            "reason": ""
+                        },
+                        {
+                            "engineer": "Harshitha Reddy Mandem",
+                            "engagement": {
+                                "engineer": "Harshitha Reddy Mandem",
+                                "date": "2026-06-30",
+                                "late_arrivals_7d": 1,
+                                "commit_trend_7d": 0.0,
+                                "response_rate_7d": 0.0,
+                                "sentiment_trend": "neutral",
+                                "disengagement_risk": "low"
+                            },
+                            "supportive_checkin_recommended": false,
+                            "reason": ""
+                        },
+                        {
+                            "engineer": "Shubham Prakash Chitte",
+                            "engagement": {
+                                "engineer": "Shubham Prakash Chitte",
+                                "date": "2026-06-30",
+                                "late_arrivals_7d": 1,
+                                "commit_trend_7d": 0.0,
+                                "response_rate_7d": 0.0,
+                                "sentiment_trend": "neutral",
+                                "disengagement_risk": "low"
+                            },
+                            "supportive_checkin_recommended": false,
+                            "reason": ""
+                        },
+                        {
+                            "engineer": "Sonali Thakur",
+                            "engagement": {
+                                "engineer": "Sonali Thakur",
+                                "date": "2026-06-30",
+                                "late_arrivals_7d": 0,
+                                "commit_trend_7d": 0.0,
+                                "response_rate_7d": 0.0,
+                                "sentiment_trend": "neutral",
+                                "disengagement_risk": "low"
+                            },
+                            "supportive_checkin_recommended": false,
+                            "reason": ""
+                        },
+                        {
+                            "engineer": "Srikar Chintalapally",
+                            "engagement": {
+                                "engineer": "Srikar Chintalapally",
+                                "date": "2026-06-30",
+                                "late_arrivals_7d": 1,
+                                "commit_trend_7d": 0.0,
+                                "response_rate_7d": 0.0,
+                                "sentiment_trend": "neutral",
+                                "disengagement_risk": "low"
+                            },
+                            "supportive_checkin_recommended": false,
+                            "reason": ""
+                        },
+                        {
+                            "engineer": "Vamshi Krishna Nallagutta",
+                            "engagement": {
+                                "engineer": "Vamshi Krishna Nallagutta",
+                                "date": "2026-06-30",
+                                "late_arrivals_7d": 1,
+                                "commit_trend_7d": 0.0,
+                                "response_rate_7d": 0.0,
+                                "sentiment_trend": "neutral",
+                                "disengagement_risk": "low"
+                            },
+                            "supportive_checkin_recommended": false,
+                            "reason": ""
+                        },
+                        {
+                            "engineer": "ccc-sravani",
+                            "engagement": {
+                                "engineer": "ccc-sravani",
+                                "date": "2026-06-30",
+                                "late_arrivals_7d": 0,
+                                "commit_trend_7d": 300.0,
+                                "response_rate_7d": 0.0,
+                                "sentiment_trend": "neutral",
+                                "disengagement_risk": "low"
+                            },
+                            "supportive_checkin_recommended": false,
+                            "reason": ""
+                        }
+                    ],
+                    "recommended_checkins": []
+                }
+            }
+        },
+        "health": {
+            "timestamp": "2026-06-30T15:37:42.080612",
+            "overall_status": "healthy",
+            "uptime": "98.9%",
+            "status_icon": "\ud83d\udfe2 Healthy",
+            "components": [
+                {
+                    "name": "github",
+                    "status": "healthy",
+                    "uptime": "99.5%",
+                    "response_time": "45ms",
+                    "last_error": null,
+                    "icon": "\u2705"
+                },
+                {
+                    "name": "attendance",
+                    "status": "healthy",
+                    "uptime": "99.8%",
+                    "response_time": "12ms",
+                    "last_error": null,
+                    "icon": "\u2705"
+                },
+                {
+                    "name": "slack",
+                    "status": "healthy",
+                    "uptime": "98.5%",
+                    "response_time": "55ms",
+                    "last_error": null,
+                    "icon": "\u2705"
+                },
+                {
+                    "name": "gemma",
+                    "status": "healthy",
+                    "uptime": "97.0%",
+                    "response_time": "850ms",
+                    "last_error": null,
+                    "icon": "\u2705"
+                },
+                {
+                    "name": "storage",
+                    "status": "healthy",
+                    "uptime": "99.9%",
+                    "response_time": "8ms",
+                    "last_error": null,
+                    "icon": "\u2705"
+                }
+            ],
+            "summary": "\u2705 System is healthy. All components operational. Average uptime: 98.9%",
+            "action_items": [
+                "\u2705 No action needed. System operating normally."
+            ]
+        },
+        "generated_at": "2026-06-30T15:37:41.949497",
+        "cache": {
+            "hit": false,
+            "ttl_seconds": 300
+        }
+    }
+}

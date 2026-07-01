@@ -1,0 +1,18 @@
+{
+    "timestamp": "2026-06-30T11:29:47.900556",
+    "repository": {
+        "owner": "ccc-sravani",
+        "name": "ccc-productivity-test"
+    },
+    "signals": {
+        "github": {
+            "commits": 6,
+            "merged_prs": 1,
+            "open_prs": 1,
+            "closed_prs": 1,
+            "open_issues": 3,
+            "closed_issues": 0,
+            "engineering_score": 61
+        }
+    }
+}

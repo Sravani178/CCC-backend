@@ -1,0 +1,32 @@
+{
+    "timestamp": "2026-06-30T15:37:41.946390",
+    "repository": {
+        "owner": "ccc-sravani",
+        "name": "ccc-productivity-test"
+    },
+    "signals": {
+        "github": {
+            "commits": 6,
+            "merged_prs": 1,
+            "open_prs": 1,
+            "closed_prs": 1,
+            "open_issues": 3,
+            "closed_issues": 0,
+            "engineering_score": 61,
+            "average_pr_cycle_hours": 0.01,
+            "average_review_turnaround_hours": null,
+            "stale_open_prs": 1,
+            "commit_cadence_by_day": {
+                "2026-06-22": 6
+            },
+            "contributors": {
+                "ccc-sravani": {
+                    "commits": 6,
+                    "prs_opened": 2,
+                    "prs_merged": 1,
+                    "issues_opened": 3
+                }
+            }
+        }
+    }
+}
