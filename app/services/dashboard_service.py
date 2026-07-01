@@ -501,14 +501,12 @@ class DashboardService:
 
             return {
                 "success": False,
-                "reason": "No Slack channel configured."
+                "reason": "missing_channel"
             }
 
         response = self.slack.post_message(
-            
             message,
-            #SLACK_CHANNEL_ID
-
+            SLACK_CHANNEL_ID
         )
 
         return response
@@ -521,12 +519,28 @@ class DashboardService:
             dashboard
         )
 
-        return {
+        slack_success = slack.get(
+            "success",
+            bool(slack.get("ok", False))
+        )
 
-            "status": "success",
+        response = {
+
+            "success": slack_success,
+
+            "status": "success" if slack_success else "failed",
 
             "dashboard": dashboard,
 
             "slack": slack
 
         }
+
+        if not slack_success:
+
+            response["reason"] = slack.get(
+                "reason",
+                "slack_post_failed"
+            )
+
+        return response
