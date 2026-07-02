@@ -47,6 +47,18 @@ GITHUB_REPO = os.getenv(
     "ccc-productivity-test"
 )
 
+GITHUB_DEFAULT_BRANCH = os.getenv(
+    "GITHUB_DEFAULT_BRANCH",
+    ""
+)
+
+GITHUB_METRICS_SINCE_DAYS = int(
+    os.getenv(
+        "GITHUB_METRICS_SINCE_DAYS",
+        "90"
+    )
+)
+
 CORS_ORIGINS = [
     origin.strip()
     for origin in os.getenv(

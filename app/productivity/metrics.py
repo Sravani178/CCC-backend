@@ -200,7 +200,11 @@ class ProductivityEngine:
 
             "commit_cadence_by_day": commit_cadence_by_day,
 
-            "contributors": contributors
+            "contributors": contributors,
+
+            "collection_status": "ok",
+
+            "collection_error": None
         }
 
     @staticmethod

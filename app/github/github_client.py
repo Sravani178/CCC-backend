@@ -2,8 +2,13 @@ import requests
 
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
+from datetime import datetime, timedelta, timezone
 
-from app.config import GITHUB_TOKEN
+from app.config import (
+    GITHUB_DEFAULT_BRANCH,
+    GITHUB_METRICS_SINCE_DAYS,
+    GITHUB_TOKEN
+)
 from app.utils.logger import logger
 
 from app.models.github_models import (
@@ -19,6 +24,12 @@ class GitHubClient:
     BASE_URL = "https://api.github.com"
 
     def __init__(self):
+
+        if not GITHUB_TOKEN:
+
+            logger.warning(
+                "GITHUB_TOKEN is not configured."
+            )
 
         self.headers = {
             "Authorization": f"Bearer {GITHUB_TOKEN}",
@@ -66,8 +77,6 @@ class GitHubClient:
 
     def authenticate(self):
         logger.info("Authenticating with GitHub...")
-        logger.info("GitHub authentication successful")
-        logger.error("GitHub authentication failed")
         try:
 
             response = self.session.get(
@@ -87,6 +96,8 @@ class GitHubClient:
                 )
 
             response.raise_for_status()
+
+            logger.info("GitHub authentication successful")
 
             return response.json()
 
@@ -110,7 +121,6 @@ class GitHubClient:
 
     def get_repo(self, owner, repo):
         logger.info(f"Fetching repository: {owner}/{repo}")
-        logger.info(f"Repo fetched: {repo}")
 
         try:
 
@@ -133,6 +143,11 @@ class GitHubClient:
             response.raise_for_status()
 
             data = response.json()
+
+            logger.info(
+                f"Repo fetched: {owner}/{repo} "
+                f"(default_branch={data['default_branch']})"
+            )
 
             return RepoModel(
                 name=data["name"],
@@ -164,18 +179,43 @@ class GitHubClient:
         self,
         owner,
         repo,
-        per_page=10
+        per_page=10,
+        branch: str | None = None,
+        since_days: int | None = None
     ):
         logger.info(f"Fetching commits for: {owner}/{repo}")
         #logger.info(f"{len(commits)} commits fetched")
 
         try:
 
+            repo_model = self.get_repo(
+                owner,
+                repo
+            )
+
+            selected_branch = (
+                branch
+                or GITHUB_DEFAULT_BRANCH
+                or repo_model.default_branch
+            )
+
+            lookback_days = (
+                since_days
+                if since_days is not None
+                else GITHUB_METRICS_SINCE_DAYS
+            )
+
+            since = (
+                datetime.now(timezone.utc) - timedelta(days=lookback_days)
+            ).isoformat()
+
             response = self.session.get(
                 f"{self.BASE_URL}/repos/{owner}/{repo}/commits",
                 headers=self.headers,
                 params={
-                    "per_page": per_page
+                    "per_page": per_page,
+                    "sha": selected_branch,
+                    "since": since
                 },
                 timeout=(5, 30)
             )
@@ -206,7 +246,10 @@ class GitHubClient:
                     )
                 )
             #logger.info(f"Fetching commits for: {owner}/{repo}")
-            logger.info(f"{len(commits)} commits fetched")
+            logger.info(
+                f"{len(commits)} commits fetched "
+                f"(branch={selected_branch}, since_days={lookback_days})"
+            )
 
             return commits
 

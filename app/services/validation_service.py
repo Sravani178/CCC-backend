@@ -187,7 +187,11 @@ class ErrorRecoveryService:
 
                 closed_issues=0,
 
-                engineering_score=50  # Neutral default
+                engineering_score=50,  # Neutral default
+
+                collection_status="fallback",
+
+                collection_error="GitHub metrics unavailable; using fallback snapshot."
 
             ),
 

@@ -60,7 +60,9 @@ class SignalService:
             average_review_turnaround_hours=github_metrics.get("average_review_turnaround_hours"),
             stale_open_prs=github_metrics.get("stale_open_prs", 0),
             commit_cadence_by_day=github_metrics.get("commit_cadence_by_day", {}),
-            contributors=github_metrics.get("contributors", {})
+            contributors=github_metrics.get("contributors", {}),
+            collection_status=github_metrics.get("collection_status", "ok"),
+            collection_error=github_metrics.get("collection_error")
         )
 
         logger.debug(

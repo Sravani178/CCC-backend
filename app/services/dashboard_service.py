@@ -162,6 +162,10 @@ class DashboardService:
                 self.repo
             )
 
+            snapshot.github.collection_status = "error"
+
+            snapshot.github.collection_error = str(e)
+
         # Validate snapshot
         if not self.validation.validate_snapshot(snapshot):
 
@@ -173,6 +177,10 @@ class DashboardService:
                 self.owner,
                 self.repo
             )
+
+            snapshot.github.collection_status = "validation_failed"
+
+            snapshot.github.collection_error = "Snapshot validation failed."
 
         logger.debug(
             f"[Pipeline] Signals collected - "

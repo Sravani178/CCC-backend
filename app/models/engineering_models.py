@@ -36,6 +36,10 @@ class GitHubSignal:
 
     contributors: dict = field(default_factory=dict)
 
+    collection_status: str = "ok"
+
+    collection_error: Optional[str] = None
+
     def to_dict(self) -> dict:
 
         return {
@@ -62,7 +66,11 @@ class GitHubSignal:
 
             "commit_cadence_by_day": self.commit_cadence_by_day,
 
-            "contributors": self.contributors
+            "contributors": self.contributors,
+
+            "collection_status": self.collection_status,
+
+            "collection_error": self.collection_error
 
         }
 

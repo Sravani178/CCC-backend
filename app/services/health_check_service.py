@@ -12,6 +12,7 @@ Provides:
 
 from dataclasses import dataclass
 from datetime import datetime
+from time import perf_counter
 from typing import Optional
 
 from app.utils.logger import logger
@@ -176,10 +177,23 @@ class HealthCheckService:
 
         try:
 
-            # In production, would make a real API call
-            # For now, assume healthy if we can import
-
+            from app.config import GITHUB_OWNER, GITHUB_REPO
             from app.github.github_client import GitHubClient
+
+            started = perf_counter()
+
+            client = GitHubClient()
+
+            client.authenticate()
+
+            client.get_repo(
+                GITHUB_OWNER,
+                GITHUB_REPO
+            )
+
+            response_time_ms = (
+                perf_counter() - started
+            ) * 1000
 
             return ComponentHealth(
 
@@ -191,7 +205,7 @@ class HealthCheckService:
 
                 last_check=datetime.now(),
 
-                response_time_ms=45.0
+                response_time_ms=response_time_ms
 
             )
 
@@ -276,9 +290,39 @@ class HealthCheckService:
 
             from app.slack.slack_client import SlackClientWrapper
 
+            started = perf_counter()
+
             client = SlackClientWrapper()
 
-            # Simple: if client initialized, assume healthy
+            response = client.auth_test()
+
+            response_time_ms = (
+                perf_counter() - started
+            ) * 1000
+
+            if not response.get("success", response.get("ok", False)):
+
+                reason = response.get(
+                    "reason",
+                    "slack_auth_failed"
+                )
+
+                return ComponentHealth(
+
+                    name="slack",
+
+                    status="unhealthy",
+
+                    uptime_percent=0.0,
+
+                    last_check=datetime.now(),
+
+                    last_error=reason,
+
+                    response_time_ms=response_time_ms
+
+                )
+
             return ComponentHealth(
 
                 name="slack",
@@ -289,7 +333,7 @@ class HealthCheckService:
 
                 last_check=datetime.now(),
 
-                response_time_ms=55.0
+                response_time_ms=response_time_ms
 
             )
 
@@ -303,9 +347,9 @@ class HealthCheckService:
 
                 name="slack",
 
-                status="degraded",
+                status="unhealthy",
 
-                uptime_percent=60.0,
+                uptime_percent=0.0,
 
                 last_check=datetime.now(),
 
