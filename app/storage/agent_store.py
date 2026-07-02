@@ -149,7 +149,21 @@ class AgentStore:
             "updated_at": row.updated_at.isoformat(),
         }
 
-    def record_daily_checkin_sent(self, member: dict, result: dict) -> None:
+    def record_checkin_sent(
+        self,
+        member: dict,
+        result: dict,
+        checkin_type: str = "daily"
+    ) -> None:
+        if checkin_type not in {
+            "daily",
+            "eod",
+            "reminder",
+            "disengagement"
+        }:
+
+            checkin_type = "daily"
+
         if self.use_database:
             with get_session() as session:
                 session.add(SentCheckin(
@@ -166,6 +180,7 @@ class AgentStore:
         rows.append({
             "engineer": member.get("name"),
             "slack_id": member.get("slack_id"),
+            "checkin_type": checkin_type,
             "date": date.today().isoformat(),
             "sent_at": result.get("sent_at") or datetime.now().isoformat(),
             "success": result.get("success", False),
@@ -175,6 +190,20 @@ class AgentStore:
             "closed_no_response": False,
         })
         self._save(self.sent_file, rows)
+
+    def record_daily_checkin_sent(self, member: dict, result: dict) -> None:
+        self.record_checkin_sent(
+            member=member,
+            result=result,
+            checkin_type="daily"
+        )
+
+    def record_eod_checkin_sent(self, member: dict, result: dict) -> None:
+        self.record_checkin_sent(
+            member=member,
+            result=result,
+            checkin_type="eod"
+        )
 
     def mark_responded(self, engineer: str, checkin_date: date | None = None) -> None:
         if self.use_database:

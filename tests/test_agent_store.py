@@ -53,6 +53,24 @@ def test_agent_store_pending_reminders(tmp_path):
     assert store.pending_reminders() == []
 
 
+def test_agent_store_records_eod_checkin_sent(tmp_path):
+
+    store = AgentStore(tmp_path)
+
+    store.record_eod_checkin_sent(
+        {"name": "Sam", "slack_id": "U123"},
+        {"success": True, "sent_at": "2026-06-30T17:30:00"}
+    )
+
+    summary = store.status_summary()
+
+    assert summary["sent_checkins"] == 1
+
+    sent = store._load(store.sent_file)
+
+    assert sent[0]["checkin_type"] == "eod"
+
+
 def test_agent_store_closes_no_response_after_reminder(tmp_path):
 
     store = AgentStore(tmp_path)

@@ -229,6 +229,11 @@ class AgentSchedulerService:
 
             )
 
+            self.store.record_eod_checkin_sent(
+                member,
+                result
+            )
+
             results.append(result)
 
         return results
